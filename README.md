@@ -1,4 +1,4 @@
-<sub>Istanbul · Building software since 2014</sub>
+<sub>Istanbul · Software developer since middle school · Business administration specialist</sub>
 
 # Hello, I’m Bahadır.
 
