@@ -2,8 +2,7 @@
 
 # Hello, I’m Bahadır.
 
-I write small, useful software: desktop tools, libraries, and reference documentation for ERP and e-commerce integrations. I’m a manager at Damla Yayınevi and Mediterranean Agency.
-
+I write small, useful software: desktop tools, libraries, and reference documentation for ERP and e-commerce integrations.
 [bahadirdogru.com](https://bahadirdogru.com) · [Projects](https://bahadirdogru.com/calismalar/) · [Notes](https://bahadirdogru.com/notlar/) · [Writing](https://bahadirdogru.com/arsiv/) · [About](https://bahadirdogru.com/hakkinda/#en)
 
 ## Sites
