@@ -5,7 +5,7 @@
 I write useful software: desktop tools, libraries, and reference documentation for ERP and e-commerce integrations.
 [bahadirdogru.com](https://bahadirdogru.com) · [Projects](https://bahadirdogru.com/calismalar/) · [Notes](https://bahadirdogru.com/notlar/) · [Writing](https://bahadirdogru.com/arsiv/) · [About](https://bahadirdogru.com/hakkinda/#en)
 
-## Sites
+## Main Projects
 
 Each one is live on its own subdomain, under one roof.
 
