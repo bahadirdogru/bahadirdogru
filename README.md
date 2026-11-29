@@ -31,6 +31,8 @@ Reference in Turkish for T-Soft REST1, Admin API v3, the app platform, Storefron
 
 ## Open source
 
+On GitHub since 2014.
+
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
 | [Katip](https://github.com/bahadirdogru/katip) | Turkish text editor powered by local AI, with Word-style track changes. | Svelte, Go, TypeScript |
